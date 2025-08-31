@@ -80,49 +80,6 @@ fun exportPdf(context: Context, dailyTotals: Map<LocalDate, Long>) {
     val pageInfo = PdfDocument.PageInfo.Builder(595, 842, 1).create()
     val page = pdfDocument.startPage(pageInfo)
     val canvas = page.canvas
-    /*val paint = android.graphics.Paint()
-    var y = 40
-    var downloadsFolder = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
-
-    paint.textSize = 12f
-    paint.isFakeBoldText = true
-    canvas.drawText("Expense Report", 40f, y.toFloat(), paint)
-    paint.isFakeBoldText = false
-    y += 30
-
-    val dateFormatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")
-    dailyTotals.forEach { expense ->
-        val text = "${expense.title} | ₹${expense.amountPaise / 100.0} | ${expense.category} | ${expense.timestamp.format(dateFormatter)}"
-        canvas.drawText(text, 40f, y.toFloat(), paint)
-        y += 20
-        if (y > 800) { // simple page break
-            document.finishPage(page)
-            val newPage = document.startPage(pageInfo)
-            y = 40
-        }
-    }
-
-    document.finishPage(page)
-
-    val downloadsFolder = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
-    val reportFolder = File(downloadsFolder, "ExpenseReport")
-    if (!reportFolder.exists()) reportFolder.mkdirs()
-
-    val file = File(reportFolder, "ExpenseReport_${System.currentTimeMillis()}.pdf")
-
-    try {
-        val fos = FileOutputStream(file)
-        document.writeTo(fos)
-        document.close()
-        fos.close()
-        Log.d("ExpensePDF", "PDF saved to: ${file.absolutePath}")
-    } catch (e: IOException) {
-        e.printStackTrace()
-        Log.e("ExpensePDF", "Error saving PDF: ${e.localizedMessage}")
-    }*/
-
-    //===============================================
-
     val paint = android.graphics.Paint().apply { textSize = 16f }
     var y = 50f
 

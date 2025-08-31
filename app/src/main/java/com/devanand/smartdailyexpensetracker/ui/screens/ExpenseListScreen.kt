@@ -39,66 +39,6 @@ import androidx.compose.ui.platform.LocalContext
 import com.devanand.smartdailyexpensetracker.domain.model.Expense
 import java.time.LocalDate
 
-/*@OptIn(ExperimentalMaterial3Api::class)
-@RequiresApi(Build.VERSION_CODES.UPSIDE_DOWN_CAKE)
-@Composable
-fun ExpenseListScreen(
-    viewModel: ExpenseListViewModel = hiltViewModel()
-) {
-    // Collect state from ViewModel
-    val expenses by viewModel.expenses.collectAsState()
-
-    Scaffold(
-        topBar = {
-            TopAppBar(
-                title = { Text("All Expenses") }
-            )
-        }
-    ) { padding ->
-        LazyColumn(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(padding)
-                .padding(16.dp)
-        ) {
-            items(expenses) { expense ->
-                Card(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(vertical = 8.dp),
-                    elevation = CardDefaults.cardElevation(4.dp)
-                ) {
-                    Column(modifier = Modifier.padding(16.dp)) {
-                        Text(
-                            text = expense.title,
-                            style = MaterialTheme.typography.titleMedium
-                        )
-                        Text(
-                            text = "₹${expense.amountPaise / 100.0}",
-                            style = MaterialTheme.typography.bodyLarge
-                        )
-                        Text(
-                            text = "Category: ${expense.category}",
-                            style = MaterialTheme.typography.bodyMedium
-                        )
-                        if (expense.notes?.isNotBlank() == true) {
-                            Text(
-                                text = "Notes: ${expense.notes}",
-                                style = MaterialTheme.typography.bodySmall
-                            )
-                        }
-                        Text(
-                            text = "Date: ${expense.date}",
-                            style = MaterialTheme.typography.labelSmall
-                        )
-                    }
-                }
-            }
-        }
-    }
-}*/
-
-
 @OptIn(ExperimentalMaterial3Api::class)
 @RequiresApi(Build.VERSION_CODES.O)
 @Composable

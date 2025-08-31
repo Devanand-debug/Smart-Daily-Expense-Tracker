@@ -17,16 +17,6 @@ import kotlinx.coroutines.launch
 import java.time.LocalDate
 import javax.inject.Inject
 
-//@HiltViewModel
-//class ExpenseListViewModel @Inject constructor(
-//    repo: ExpenseRepository
-//) : ViewModel() {
-//
-//    @RequiresApi(Build.VERSION_CODES.UPSIDE_DOWN_CAKE)
-//    val expenses: StateFlow<List<Expense>> = repo.observeToday(today = LocalDate.EPOCH)
-//        .stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
-//}
-
 @RequiresApi(Build.VERSION_CODES.O)
 @HiltViewModel
 class ExpenseListViewModel @Inject constructor(
